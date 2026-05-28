@@ -1,25 +1,28 @@
+import { renderHeader } from './module/header.js';
+import { renderFooter } from './module/footer.js';
+
 /* 
 window에 스크롤이 생기면 할일
   그 스크롤양이 0보다 크면 body에 active 추가
   0이면 active 제거
 */
 // const body = document.body;
-const header = document.querySelector("body > header");
+const header = document.querySelector('body > header');
 
-window.addEventListener("scroll", () => {
+window.addEventListener('scroll', () => {
   if (window.scrollY > 0) {
-    header.classList.add("fixed");
+    header.classList.add('fixed');
   } else {
-    header.classList.remove("fixed");
+    header.classList.remove('fixed');
   }
 });
 
-const slideWrapper = document.querySelector(".slidewrapper"),
-  slideContainer = slideWrapper.querySelector(".slidecontainer"),
-  slides = slideContainer.querySelectorAll("li"),
+const slideWrapper = document.querySelector('.slidewrapper'),
+  slideContainer = slideWrapper.querySelector('.slidecontainer'),
+  slides = slideContainer.querySelectorAll('li'),
   slideCount = slides.length,
-  prevBtn = slideWrapper.querySelector(".prev"),
-  nextBtn = slideWrapper.querySelector(".next");
+  prevBtn = slideWrapper.querySelector('.prev'),
+  nextBtn = slideWrapper.querySelector('.next');
 let currentIdx = 0;
 
 /* slideContainer 너비 지정 */
@@ -49,11 +52,14 @@ function moveSlide(num) {
   (첫번째 슬라이드면 마지막 슬라이드로 이동)
   moveSlide(nextIdx) 실행  
 */
-nextBtn.addEventListener("click", () => {
+nextBtn.addEventListener('click', () => {
   let nextIdx = (currentIdx + 1) % slideCount;
   moveSlide(nextIdx);
 });
-prevBtn.addEventListener("click", () => {
+prevBtn.addEventListener('click', () => {
   let nextIdx = (currentIdx - 1 + slideCount) % slideCount;
   moveSlide(nextIdx);
 });
+
+renderHeader();
+renderFooter();
