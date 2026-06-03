@@ -12,6 +12,9 @@
     <link
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/common.css" />
     <link rel="stylesheet" href="css/about.css" />
   </head>
@@ -110,44 +113,43 @@
             Here's some examples of what you can create with our app.
           </p>
         </div>
-        <ul class="slidecontainer">
-          <li>
-            <img src="images/portfolio_01.jpg" alt="portfolio_01" />
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
-              autem consequatur facere, dolores fugiat magnam neque doloribus
-              sint, ea odio sed dicta eos iste quos accusantium quia! Ut,
-              pariatur quia.
-            </p>
-            <a href="" class="text-link">Link to portfolio &rarr;</a>
-          </li>
-          <li>
-            <img src="images/portfolio_01.jpg" alt="portfolio_01" />
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
-              autem consequatur facere, dolores fugiat magnam neque doloribus
-              sint, ea odio sed dicta eos iste quos accusantium quia! Ut,
-              pariatur quia.
-            </p>
-            <a href="" class="text-link">Link to portfolio &rarr;</a>
-          </li>
-          <li>
-            <img src="images/portfolio_01.jpg" alt="portfolio_01" />
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
-              autem consequatur facere, dolores fugiat magnam neque doloribus
-              sint, ea odio sed dicta eos iste quos accusantium quia! Ut,
-              pariatur quia.
-            </p>
-            <a href="" class="text-link">Link to portfolio &rarr;</a>
-          </li>
-        </ul>
-        <button type="button" class="button prev">
-          <span class="material-icons">chevron_left</span>
-        </button>
-        <button type="button" class="button next">
-          <span class="material-icons">chevron_right</span>
-        </button>
+        <div class="swiper">
+          <ul class="slidecontainer swiper-wrapper">
+            <li class="swiper-slide">
+              <img src="images/portfolio_01.jpg" alt="portfolio_01" />
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
+                autem consequatur facere, dolores fugiat magnam neque doloribus
+                sint, ea odio sed dicta eos iste quos accusantium quia! Ut,
+                pariatur quia.
+              </p>
+              <a href="" class="text-link">Link to portfolio &rarr;</a>
+            </li>
+            <li class="swiper-slide">
+              <img src="images/portfolio_01.jpg" alt="portfolio_01" />
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
+                autem consequatur facere, dolores fugiat magnam neque doloribus
+                sint, ea odio sed dicta eos iste quos accusantium quia! Ut,
+                pariatur quia.
+              </p>
+              <a href="" class="text-link">Link to portfolio &rarr;</a>
+            </li>
+            <li class="swiper-slide">
+              <img src="images/portfolio_01.jpg" alt="portfolio_01" />
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
+                autem consequatur facere, dolores fugiat magnam neque doloribus
+                sint, ea odio sed dicta eos iste quos accusantium quia! Ut,
+                pariatur quia.
+              </p>
+              <a href="" class="text-link">Link to portfolio &rarr;</a>
+            </li>
+          </ul>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
       </section>
       <section class="cta inner-pd d-flex flex-column align-items-center g-2">
         <div class="content d-flex flex-column g-1">
@@ -162,6 +164,7 @@
     <footer
       id="footer"
       class="inner-pd d-flex flex-column align-items-center g-1"></footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="js/main.js" type="module"></script>
     <script src="js/about.js"></script>
   </body>

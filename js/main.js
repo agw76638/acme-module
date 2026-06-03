@@ -7,26 +7,26 @@ window에 스크롤이 생기면 할일
   0이면 active 제거
 */
 // const body = document.body;
-const header = document.querySelector('body > header');
+// const header = document.querySelector('body > header');
 
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 0) {
-    header.classList.add('fixed');
-  } else {
-    header.classList.remove('fixed');
-  }
-});
+// window.addEventListener('scroll', () => {
+//   if (window.scrollY > 0) {
+//     header.classList.add('fixed');
+//   } else {
+//     header.classList.remove('fixed');
+//   }
+// });
 
-const slideWrapper = document.querySelector('.slidewrapper'),
-  slideContainer = slideWrapper.querySelector('.slidecontainer'),
-  slides = slideContainer.querySelectorAll('li'),
-  slideCount = slides.length,
-  prevBtn = slideWrapper.querySelector('.prev'),
-  nextBtn = slideWrapper.querySelector('.next');
-let currentIdx = 0;
+// const slideWrapper = document.querySelector('.slidewrapper'),
+//   slideContainer = slideWrapper.querySelector('.slidecontainer'),
+//   slides = slideContainer.querySelectorAll('li'),
+//   slideCount = slides.length,
+//   prevBtn = slideWrapper.querySelector('.prev'),
+//   nextBtn = slideWrapper.querySelector('.next');
+// let currentIdx = 0;
 
 /* slideContainer 너비 지정 */
-slideContainer.style.width = `${slideCount * 100}%`;
+// slideContainer.style.width = `${slideCount * 100}%`;
 
 /* 
 슬라이드 이동 함수 
@@ -52,14 +52,22 @@ function moveSlide(num) {
   (첫번째 슬라이드면 마지막 슬라이드로 이동)
   moveSlide(nextIdx) 실행  
 */
-nextBtn.addEventListener('click', () => {
-  let nextIdx = (currentIdx + 1) % slideCount;
-  moveSlide(nextIdx);
-});
-prevBtn.addEventListener('click', () => {
-  let nextIdx = (currentIdx - 1 + slideCount) % slideCount;
-  moveSlide(nextIdx);
-});
+// nextBtn.addEventListener('click', () => {
+//   let nextIdx = (currentIdx + 1) % slideCount;
+//   moveSlide(nextIdx);
+// });
+// prevBtn.addEventListener('click', () => {
+//   let nextIdx = (currentIdx - 1 + slideCount) % slideCount;
+//   moveSlide(nextIdx);
+// });
 
 renderHeader();
 renderFooter();
+
+const swiper = new Swiper('.swiper', {
+  // Navigation arrows
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+});

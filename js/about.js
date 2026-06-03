@@ -1,4 +1,4 @@
-const questions = document.querySelectorAll(".qnalist details");
+const questions = document.querySelectorAll('.qnalist details');
 
 /*
   let c = a.getAttribute('title')
@@ -9,19 +9,19 @@ const questions = document.querySelectorAll(".qnalist details");
   대상.hasAttribute(속성명)  true, false
 */
 questions.forEach(question => {
-  question.addEventListener("click", e => {
+  question.addEventListener('click', e => {
     e.preventDefault();
     //open 상태 확인
-    let isOpen = question.hasAttribute("open");
+    let isOpen = question.hasAttribute('open');
 
     //모든 details에서 open 제거
     questions.forEach(q => {
-      q.removeAttribute("open");
+      q.removeAttribute('open');
     });
     //isOpen true면 접고, isOpen false 열기
     // if (isOpen === false) {
     if (!isOpen) {
-      question.setAttribute("open", "");
+      question.setAttribute('open', '');
     }
   });
 });
@@ -39,3 +39,19 @@ questions.forEach(q => {
   });
 });
 */
+
+const swiper = new Swiper('.swiper', {
+  // Optional parameters
+
+  // If we need pagination
+  pagination: {
+    el: '.swiper-pagination',
+    clickable: true,
+  },
+
+  // Navigation arrows
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+});
